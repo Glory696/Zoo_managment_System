@@ -6,7 +6,6 @@ interface Animal {
     void feed();
 }
 
-
 abstract class Vertebrate implements Animal {
     private String name;
     private int age;
@@ -73,7 +72,6 @@ abstract class Vertebrate implements Animal {
                 '}';
     }
 }
-
 
 abstract class Reptile extends Vertebrate {
     private double bodyTemperature;
